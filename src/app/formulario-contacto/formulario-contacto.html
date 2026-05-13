@@ -5,17 +5,17 @@
     <label >Correo</label>
     <input [(ngModel)]="correo" name="correo" placeholder="Escriba su correo">
     <label >Asunto</label>
-    <input [(ngModel)]="asunto" name="asunto" placeholder="Escriba su asunto">
+    <input [(ngModel)]="asunto" name="asunto" placeholder="Escriba un asunto">
     <label >Mensaje</label>
-    <input [(ngModel)]="mensaje" name="mensaje" placeholder="Escriba su mensaje">
+    <input [(ngModel)]="mensaje" name="mensaje" placeholder="Escriba un mensaje">
     <button type="submit">guardar</button>
 </form>
 <table>
     <tr >
         <th>Nombre</th>
-        <th>Core</th>
+        <th>Correo</th>
         <th>Asunto</th>
-        <th>Mensaje/th>
+        <th>Mensaje</th>
     </tr>
     <tr *ngFor="let i of liscontacto">
         <td>{{i.nombre}}</td>

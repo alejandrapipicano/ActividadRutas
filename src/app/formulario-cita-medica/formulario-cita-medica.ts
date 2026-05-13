@@ -11,18 +11,20 @@ import { CommonModule } from '@angular/common';
 export class FormularioCitaMedica {
 
  nombre:string='';
- apellido:string='';
- correo:string='';
- telefono:string='';
+ documento:string='';
+ fecha:string='';
+ hora:string='';
+ especialidad: string='';
 
  lisMedicas:any[]=[];
 
  guardar(){
   const citas={
     nombre:this.nombre,
-    apellido:this.apellido,
-    correo:this.correo,
-    telefono:this.telefono
+    documento:this.documento,
+    fecha:this.fecha,
+    hora:this.hora,
+    especialidad:this.especialidad
   }
   this.lisMedicas.push(citas);
   console.log(this.lisMedicas);

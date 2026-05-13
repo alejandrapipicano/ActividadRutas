@@ -7,8 +7,8 @@
  <input [(ngModel)]="tipo" name="tipo" placeholder="Escriba el tipo ">
  <label>Edad</label>
  <input [(ngModel)]="edad" name="edad" placeholder="Escriba la edad de la mascota">
- <label>Mascota</label>
- <input [(ngModel)]="mascota" name="mascota" placeholder="Escriba el nombre del dueño">
+ <label>Dueño</label>
+ <input [(ngModel)]="dueno" name="dueno" placeholder="Escriba el nombre del dueño">
  <button type="submit">aceptar</button>    
 </form>
 <table>
@@ -16,13 +16,13 @@
         <th>Nombre</th>      
         <th>Tipo</th>
         <th>Edad</th>
-        <th>Mascota</th>
+        <th>Dueño</th>
     </tr>
     <tr *ngFor="let i of lisMascota">
 
         <td>{{i.nombre}}</td>
         <td>{{i.tipo}}</td>
         <td>{{i.edad}}</td>
-        <td>{{i.Mascota}}</td>
+        <td>{{i.dueno}}</td>
     </tr>
 </table>

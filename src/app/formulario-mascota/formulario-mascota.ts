@@ -12,7 +12,7 @@ export class FormularioMascota {
   nombre:string='';
   tipo:string='';
   edad:string='';
-  mascota:string='';
+  dueno:string='';
 
   lisMascota:any[]=[]
 
@@ -21,7 +21,7 @@ export class FormularioMascota {
       nombre:this.nombre,
       tipo:this.tipo,
       edad:this.edad,
-      mascota:this.mascota
+      dueno:this.dueno
     }
     this.lisMascota.push(mascot);
     console.log(this.lisMascota);

@@ -1,5 +1,5 @@
 <h1>FORMULARIO CLIENTE</h1>
-<form (ngSubmit)="guardar()"></form>
+<form (ngSubmit)="guardar()">
     <label>Nombre</label>
     <input [(ngModel)]="nombre" name="nombre" placeholder="Escriba su nombre">
     <label>Cedula</label>
@@ -8,7 +8,7 @@
     <input [(ngModel)]="direccion" name="direccion" placeholder="Escriba su direccion">
     <label>Telefono</label>
     <input [(ngModel)]="telefono" name="telefono" placeholder="Escriba su telefono">
-    <button type="submit"> Agregar</button>
+    <button type="submit">Guardar</button>
 </form>
 <table>
     <tr>

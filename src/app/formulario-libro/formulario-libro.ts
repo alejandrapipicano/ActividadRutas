@@ -15,7 +15,7 @@ export class FormularioLibro {
   anio:string='';
   editorial:string='';
 
-  lisLibros:any[]=[];
+  lisLibro:any[]=[];
 
   guardar(){
     const libro={
@@ -24,8 +24,8 @@ export class FormularioLibro {
       anio:this.anio,
       editorial:this.editorial
     }
-    this.lisLibros.push(libro);
-    console.log(this.lisLibros);
+    this.lisLibro.push(libro);
+    console.log(this.lisLibro);
     
   }
 }

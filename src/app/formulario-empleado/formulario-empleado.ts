@@ -13,7 +13,7 @@ export class FormularioEmpleado {
   nombre:string='';
   documento:string='';
   cargo:string='';
-  salario:string='';
+  salario:number=0;
 
   lisEmpleado: any[]=[]
 

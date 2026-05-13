@@ -6,7 +6,7 @@
     <label>Autor</label>
     <input [(ngModel)]="autor" name="autor" placeholder="Escriba nombre del autor">
     <label>Año</label>
-    <input [(ngModel)]="anho" name="año" placeholder="Escriba el año">
+    <input [(ngModel)]="anio" name="anio" placeholder="Escriba el año">
     <label>Editorial</label>
     <input [(ngModel)]="editorial" name="editorial" placeholder="Escriba el nombre del editorial">    
     <button type="submit">guardar</button>
@@ -19,7 +19,7 @@
         <th>Editorial</th>
 
     </tr>
-    <tr *ngFor="let i of LisLibro">
+    <tr *ngFor="let i of lisLibro">
         <td>{{i.titulo}}</td>    
         <td>{{i.autor}}</td>
         <td>{{i.anio}}</td>

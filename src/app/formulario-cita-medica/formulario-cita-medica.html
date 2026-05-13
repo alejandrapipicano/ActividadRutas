@@ -1,27 +1,31 @@
 <h1>FORMULARIO CITA MEDICA</h1>
 <form (ngSubmit) ="guardar()">
     <label >Nombre</label>
-    <input [(ngModel)]="nombre" name="nombre" placeholder="Escriba su nombre">
-    <label>Apellido</label>
-    <input [(ngModel)]="apellido" name="apellido" placeholder="Escriba su apellido">
-    <label>Correo</label>
-    <input [(ngModel)]="correo" name="correo" placeholder="Escriba su correo">
-    <label >Telefono</label>
-    <input [(ngModel)]="telefono" name="telefono" placeholder="Escriba su telefono">
+    <input [(ngModel)]="nombre" name="nombre" placeholder="Nombre del paciente">
+    <label>Documento</label>
+    <input [(ngModel)]="documento" name="documento" placeholder="Escriba el documento">
+    <label>Fecha</label>
+    <input [(ngModel)]="fecha" name="fecha" placeholder="Fecha">
+    <label >Hora</label>
+    <input [(ngModel)]="hora" name="hora" placeholder="Escriba la Hora">
+    <label >Especialidad</label>
+    <input [(ngModel)]="especialidad" name="especialidad" placeholder="Escriba su especialidad">
     <button type="submit">Guardar</button>
 </form>
 <table>
     <tr>
         <th>Nombre</th>
-        <th>Apellido</th>
-        <th>Correo</th>
-        <th>Telefono</th>
+        <th>Documento</th>
+        <th>Fecha</th>
+        <th>Hora</th>
+        <th>Especialidad</th>
     </tr>
     <tr *ngFor="let i of lisMedicas">
         <td>{{i.nombre}}</td>
-        <td>{{i.apellido}}</td>
-        <td>{{i.correo}}</td>
-        <td>{{i.telefono}}</td>
+        <td>{{i.documento}}</td>
+        <td>{{i.fecha}}</td>
+        <td>{{i.hora}}</td>
+        <td>{{i.especialidad}}</td>
         
     </tr>
 </table>
