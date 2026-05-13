@@ -1,0 +1,27 @@
+<h1>FORMULARIO EMPLEADO</h1>
+<form (ngSubmit)="guardar()">
+<label>Nombre</label>
+<input [(ngModel)]="nombre" name="nombre" placeholder="Escriba su nombre">
+<label>Documento</label>
+<input [(ngModel)]="documento" name="documento" placeholder="Escriba su nomero de documento ">
+<label>Cargo</label>
+<input [(ngModel)]="cargo" name="cargo" placeholder="Escriba cargo">
+<label>Salario</label>
+<input [(ngModel)]="salario" name="salario" placeholder="Total del salario">
+<button type="submit">Guardar</button>
+</form>
+<table>
+    <tr>
+        <th>Nombre</th>
+        <th>Documento</th>
+        <th>Cargo</th>
+        <th>Salario</th>
+    </tr>
+    <tr *ngFor="let i of lisEmpleado ">
+        <td>{{i.nombre}}</td>
+        <td>{{i.documento}}</td>
+        <td>{{i.cargo}}</td>
+        <td>{{i.salario}}</td>
+
+    </tr>
+</table>

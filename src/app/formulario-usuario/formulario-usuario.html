@@ -1,0 +1,26 @@
+<h1>FORMULARIO USUARIOS</h1>
+<form (ngSubmit)="guardar()">
+    <label>Nombre</label>
+    <input [(ngModel)]="nombre" name="nombre" placeholder="Escriba su nombre">
+    <label>Apellido</label>
+    <input [(ngModel)]="apellido" name="apellido" placeholder="Escriba su apellido">
+    <label>Correo</label>
+    <input [(ngModel)]="correo" name="correo" placeholder="Escriba su correo">
+    <label>Telefono</label>
+    <input [(ngModel)]="telefono" name="telefono" placeholder="Escriba su telefono"> 
+    <button type="submit">Guardar</button>   
+</form>
+<table>
+    <tr>
+        <th>Nombre</th>
+        <th>Apellido</th>
+        <th>Correo</th>
+        <th>Telefono</th>
+    </tr>
+    <tr *ngFor="let i of lisUsuario">
+        <td>{{i.nombre}}</td>    
+        <td>{{i.apellido}}</td>
+        <td>{{i.correo}}</td>
+        <td>{{i.telefono}}</td>    
+    </tr>
+</table>

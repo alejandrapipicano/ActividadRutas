@@ -1,0 +1,28 @@
+<h1>FORMULARIO MASCOTA</h1>
+<form (ngSubmit)="guardar()">
+    
+ <label>Nombre</label>
+ <input [(ngModel)]="nombre" name="nombre" placeholder="Escriba Nombre de la mascota">
+ <label>Tipo</label>
+ <input [(ngModel)]="tipo" name="tipo" placeholder="Escriba el tipo ">
+ <label>Edad</label>
+ <input [(ngModel)]="edad" name="edad" placeholder="Escriba la edad de la mascota">
+ <label>Mascota</label>
+ <input [(ngModel)]="mascota" name="mascota" placeholder="Escriba el nombre del dueño">
+ <button type="submit">aceptar</button>    
+</form>
+<table>
+    <tr>
+        <th>Nombre</th>      
+        <th>Tipo</th>
+        <th>Edad</th>
+        <th>Mascota</th>
+    </tr>
+    <tr *ngFor="let i of lisMascota">
+
+        <td>{{i.nombre}}</td>
+        <td>{{i.tipo}}</td>
+        <td>{{i.edad}}</td>
+        <td>{{i.Mascota}}</td>
+    </tr>
+</table>

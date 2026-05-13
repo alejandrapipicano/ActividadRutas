@@ -1,0 +1,27 @@
+<h1>FORMULARIO CLIENTE</h1>
+<form (ngSubmit)="guardar()"></form>
+    <label>Nombre</label>
+    <input [(ngModel)]="nombre" name="nombre" placeholder="Escriba su nombre">
+    <label>Cedula</label>
+    <input [(ngModel)]="cedula" name="cedula" placeholder="Escriba su numero de CC">
+    <label >Direccion</label>
+    <input [(ngModel)]="direccion" name="direccion" placeholder="Escriba su direccion">
+    <label>Telefono</label>
+    <input [(ngModel)]="telefono" name="telefono" placeholder="Escriba su telefono">
+    <button type="submit"> Agregar</button>
+</form>
+<table>
+    <tr>
+        <th>Nombre</th>
+        <th>Cedula</th>
+        <th>Direccion</th>
+        <th>Telefono</th>
+
+    </tr>
+    <tr *ngFor="let i of lisCliente">
+        <td>{{i.nombre}}</td>
+        <td>{{i.cedula}}</td>
+        <td>{{i.direccion}}</td>
+        <td>{{i.telefono}}</td>
+    </tr>
+</table>
